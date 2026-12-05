@@ -4,6 +4,7 @@
 
 [🌐 Live page / صفحة المشروع](https://ahmadds.qzz.io/w/report-message-command)
 
+**Language:** JavaScript  
 `Discord` `Discord.js` `Slash Commands` `Context Menu` `Moderation` `Report` `Embed` `Bot` `Code`
 
 ## 🚀 Setup
