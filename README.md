@@ -5,7 +5,7 @@
 [🌐 Live page / صفحة المشروع](https://ahmadds.qzz.io/w/report-message-command)
 
 **Language:** JavaScript  
-`Discord` `Discord.js` `Slash Commands` `Context Menu` `Moderation` `Report` `Embed` `Bot` `Code`
+`Discord` `discord.js` `Slash Commands` `Context Menu` `Moderation` `Report` `Embed` `Bot` `Code`
 
 ## 🚀 Setup
 1. Put the code in a `report.js` file inside the `commands` folder
