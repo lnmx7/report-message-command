@@ -2,7 +2,7 @@
 
 > A message context menu command: a member right-clicks any message → Apps → "Report message", and a tidy report (author, reporter, message text and its link) reaches the moderators in a private channel, while the member only gets a private reply.
 
-[🌐 Live page / صفحة المشروع](https://ahmadds.qzz.io/w/report-message-command)
+[🌐 Live page / صفحة المشروع](https://lnmxapp.com/w/report-message-command)
 
 **Language:** JavaScript  
 `Discord` `discord.js` `Slash Commands` `Context Menu` `Moderation` `Report` `Embed` `Bot` `Code`
@@ -35,6 +35,6 @@ See [`report.js`](report.js).
 أمر من قائمة الرسالة: العضو يضغط كليك يمين على أي رسالة ← التطبيقات ← «الإبلاغ عن الرسالة»، فيوصل بلاغ منظّم للمشرفين في روم خاص (صاحب الرسالة والمبلّغ ونص الرسالة ورابطها)، والعضو يستلم رد خاص فقط.
 
 ---
-Made with ❤️ — more projects at https://ahmadds.qzz.io
+Made with ❤️ — more projects at https://lnmxapp.com
 
 📦 [All versions / كل الإصدارات](https://github.com/lnmx7/report-message-command/releases)
